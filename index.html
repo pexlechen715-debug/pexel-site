@@ -14,8 +14,7 @@
     background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
     border-radius:24px;backdrop-filter:blur(8px)}
   .avatar{width:96px;height:96px;margin:0 auto 20px;border-radius:50%;
-    display:grid;place-items:center;font-size:42px;font-weight:700;color:#fff;
-    background:linear-gradient(135deg,#3b82f6,#8b5cf6)}
+    object-fit:cover;display:block;border:3px solid rgba(255,255,255,.25)}
   h1{font-size:36px;letter-spacing:.02em}
   .domain{margin-top:6px;color:#8ea2c9;font-size:14px}
   .bio{margin-top:20px;font-size:17px;line-height:1.7;color:#d7deeb}
@@ -31,7 +30,7 @@
 </head>
 <body>
   <main class="card">
-    <div class="avatar">p</div>
+    <img class="avatar" src="avatar.jpg" alt="pexel">
     <h1>pexel</h1>
     <div class="domain">pexel.loc.cc</div>
     <p class="bio">喜欢折腾安卓，还有黑苹果。<br>Root、LSPosed、EFI，越折腾越快乐。</p>
